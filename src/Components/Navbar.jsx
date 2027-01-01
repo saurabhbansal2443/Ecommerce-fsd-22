@@ -28,7 +28,7 @@ const Navbar = () => {
             isDark ? "text-blue-400" : "text-blue-600"
           }`}
         >
-          Nile
+          Nilee
         </Link>
 
         {/* Search Bar */}
